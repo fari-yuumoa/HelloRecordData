@@ -1,57 +1,52 @@
 [
-  {
-    "id": 1,
-    "title": "Tell Your World",
-    "unit": 0
-  },
-  {
-    "id": 2,
-    "title": "ネクストネスト",
-    "unit": 0
-  },
-  {
-    "id": 3,
-    "title": "メルト",
-    "unit": 0
-  },
-  {
-    "id": 4,
-    "title": "初音ミクの消失",
-    "unit": 0
-  },
-  {
-    "id": 5,
-    "title": "Blessing",
-    "unit": 0
-  },
-  {
-    "id": 6,
-    "title": "alive",
-    "unit": 0
-  },
-  {
-    "id": 7,
-    "title": "ロキ",
-    "unit": 1
-  },
-  {
-    "id": 8,
-    "title": "テオ",
-    "unit": 1
-  },
-  {
-    "id": 9,
-    "title": "ヒバナ -Reloaded-",
-    "unit": 1
-  },
-  {
-    "id": 10,
-    "title": "ハッピーシンセサイザ",
-    "unit": 2
-  },
-  {
-    "id": 11,
-    "title": "Nostalogic",
-    "unit": 2
-  }
+  { "id": 1, "title": "Tell Your World", "unit": 0 },
+  { "id": 2, "title": "ネクストネスト", "unit": 0 },
+  { "id": 3, "title": "メルト", "unit": 0 },
+  { "id": 4, "title": "初音ミクの消失", "unit": 0 },
+  { "id": 5, "title": "Blessing", "unit": 0 },
+  { "id": 6, "title": "alive", "unit": 0 },
+  { "id": 7, "title": "ロキ", "unit": 1 },
+  { "id": 8, "title": "テオ", "unit": 1 },
+  { "id": 9, "title": "ヒバナ -Reloaded-", "unit": 1 },
+  { "id": 10, "title": "ハッピーシンセサイザ", "unit": 2 },
+  { "id": 11, "title": "Nostalogic", "unit": 2 },
+  { "id": 12, "title": "ツギハギスタッカート", "unit": 2 },
+  { "id": 13, "title": "劣等上等", "unit": 3 },
+  { "id": 14, "title": "ドクター＝ファンクビート", "unit": 3 },
+  { "id": 15, "title": "フラジール", "unit": 3 },
+  { "id": 16, "title": "ブリキノダンス", "unit": 4 },
+  { "id": 17, "title": "スイートマジック", "unit": 4 },
+  { "id": 18, "title": "ぼうけんのしょがきえました！", "unit": 4 },
+  { "id": 19, "title": "シャルル", "unit": 5 },
+  { "id": 20, "title": "ハロ／ハワユ", "unit": 5 },
+  { "id": 21, "title": "自傷無色", "unit": 5 },
+  { "id": 22, "title": "needLe", "unit": 1 },
+  { "id": 23, "title": "アイドル新鋭隊", "unit": 2 },
+  { "id": 24, "title": "Ready Steady", "unit": 3 },
+  { "id": 25, "title": "セカイはまだ始まってすらいない", "unit": 4 },
+  { "id": 26, "title": "悔やむと書いてミライ", "unit": 5 },
+  { "id": 27, "title": "セカイ", "unit": 9 },
+  { "id": 28, "title": "ワーワーワールド", "unit": 9 },
+  { "id": 29, "title": "アスノヨゾラ哨戒班", "unit": 1 },
+  { "id": 30, "title": "ニア", "unit": 2 },
+  { "id": 31, "title": "Just Be Friends", "unit": 3 },
+  { "id": 32, "title": "脱法ロック", "unit": 4 },
+  { "id": 33, "title": "命に嫌われている", "unit": 5 },
+  { "id": 34, "title": "ワールドイズマイン", "unit": 0 },
+  { "id": 35, "title": "ダンスロボットダンス", "unit": 4 },
+  { "id": 36, "title": "Hand in Hand", "unit": 0 },
+  { "id": 37, "title": "夜咄ディセイブ", "unit": 3 },
+  { "id": 38, "title": "Gimme×Gimme", "unit": 0 },
+  { "id": 39, "title": "ビバハピ", "unit": 2 },
+  { "id": 40, "title": "ジャンキーナイトタウンオーケストラ", "unit": 0 },
+  { "id": 41, "title": "ミラクルペイント", "unit": 4 },
+  { "id": 42, "title": "on the rocks", "unit": 0 },
+  { "id": 43, "title": "携帯恋話", "unit": 5 },
+  { "id": 44, "title": "39みゅーじっく！", "unit": 0 },
+  { "id": 45, "title": "青く駆けろ！", "unit": 1 },
+  { "id": 46, "title": "ステラ", "unit": 1 },
+  { "id": 47, "title": "Leia - Remind", "unit": 0 },
+  { "id": 48, "title": "ジャックポットサッドガール", "unit": 5 },
+  { "id": 49, "title": "メルティランドナイトメア", "unit": 2 },
+  { "id": 50, "title": "乙女解剖", "unit": 5 }
 ]
